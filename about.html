@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — BeMyGuide</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-left">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+    </div>
+
+    <div class="brand">BeMyGuide</div>
+
+    <div class="nav-right">
+      <a href="signup.html" class="nav-link btn-ghost">Sign Up / Login</a>
+      <a href="home.html" class="nav-link btn-cta">Explore</a>
+    </div>
+  </header>
+
+  <main class="page about-page">
+    <section class="container">
+      <h1>About BeMyGuide</h1>
+      <p class="lead">
+        BeMyGuide connects travelers with verified local guides for small-group or one-on-one experiences.
+        Our goal is to make travel more human — meet a person, not a tour.
+      </p>
+
+      <div class="two-col">
+        <div>
+          <h2>Our Mission</h2>
+          <p>We help travelers discover cities through the eyes of locals — from tucked-away cafés to neighborhood street food. Language filters, interest tags, and user profiles help you match with a guide who suits your vibe.</p>
+
+          <h3>Core Features</h3>
+          <ul>
+            <li>Swipe to explore local profiles</li>
+            <li>Language & interest filters</li>
+            <li>In-app chat to plan your meetup</li>
+            <li>Ratings & reviews (future)</li>
+          </ul>
+        </div>
+
+        <aside class="founder-card">
+          <!-- Founder image placeholder -->
+          <div class="founder-photo">
+            <svg viewBox="0 0 160 160" class="founder-svg" aria-hidden="true">
+              <rect width="160" height="160" rx="16" fill="#f0f4ff"/>
+              <circle cx="80" cy="60" r="34" fill="#d6e4ff"/>
+              <rect x="32" y="106" width="96" height="34" rx="10" fill="#d6e4ff"/>
+            </svg>
+          </div>
+          <div class="founder-info">
+            <h4>Mohamed Bishar</h4>
+            <p class="muted">Founder & Product</p>
+            <p>Building experiences that turn travelers into friends. Passionate about UX, community, and accessible travel.</p>
+            <div class="socials">
+              <!-- placeholder links -->
+              <a href="#" class="social">Twitter</a> · <a href="#" class="social">GitHub</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>© <span id="year2"></span> BeMyGuide — Hackathon Demo</div>
+  </footer>
+
+  <script src="index.js"></script>
+  <script>document.getElementById('year2').textContent = new Date().getFullYear();</script>
+</body>
+</html>
