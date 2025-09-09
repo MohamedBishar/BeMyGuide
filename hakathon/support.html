@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Support — BeMyGuide</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-left">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+    </div>
+
+    <div class="brand">BeMyGuide</div>
+
+    <div class="nav-right">
+      <a href="signup.html" class="nav-link btn-ghost">Sign Up</a>
+      <a href="home.html" class="nav-link btn-cta">Explore</a>
+    </div>
+  </header>
+
+  <main class="page support-page">
+    <section class="container">
+      <h1>Support</h1>
+      <p class="lead">Questions? Feedback? Use the form below and we'll reply soon.</p>
+
+      <form id="supportForm" class="form-card">
+        <label for="supportName">Your name</label>
+        <input id="supportName" name="name" type="text" required />
+
+        <label for="supportEmail">Your email</label>
+        <input id="supportEmail" name="email" type="email" required />
+
+        <label for="supportMessage">Message</label>
+        <textarea id="supportMessage" name="message" rows="6" required></textarea>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </div>
+
+        <p id="supportStatus" class="muted" style="display:none">Thanks — your message was received.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>© <span id="year5"></span> BeMyGuide — Hackathon Demo</div>
+  </footer>
+
+  <script src="index.js"></script>
+  <script>document.getElementById('year5').textContent = new Date().getFullYear();</script>
+</body>
+</html>

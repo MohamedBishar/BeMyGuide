@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Explore — BeMyGuide</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-left">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+    </div>
+
+    <div class="brand">BeMyGuide</div>
+
+    <div class="nav-right">
+      <a href="signup.html" class="nav-link btn-ghost">Profile</a>
+      <a href="support.html" class="nav-link">Support</a>
+    </div>
+  </header>
+
+  <main class="page explore-page">
+    <section class="container">
+      <div class="explore-header">
+        <h1>Explore locals</h1>
+        <div class="filters">
+          <select id="filter-language"><option value="">All languages</option></select>
+          <select id="filter-interest"><option value="">All interests</option></select>
+        </div>
+      </div>
+
+      <div id="deck" class="deck">
+        <!-- JS will render profile cards here; initial two are visible as sample -->
+        <article class="card profile" data-id="indian-boy">
+          <div class="card-media">
+            <!-- inline svg placeholder -->
+            <svg viewBox="0 0 280 180" class="big-avatar" aria-hidden="true">
+              <rect width="280" height="180" rx="12" fill="#fff0e6"/>
+              <circle cx="70" cy="70" r="40" fill="#ffd6a5"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <h3>Arjun <span class="age">22</span></h3>
+            <div class="meta"><span class="chip">Hindi</span> <span class="chip">Foodie</span></div>
+            <p class="muted">Old Delhi walks, street-food specialist.</p>
+          </div>
+          <div class="card-actions">
+            <button class="swipe no">✗</button>
+            <button class="swipe yes">✓</button>
+          </div>
+        </article>
+
+        <article class="card profile" data-id="indian-girl">
+          <div class="card-media">
+            <svg viewBox="0 0 280 180" class="big-avatar" aria-hidden="true">
+              <rect width="280" height="180" rx="12" fill="#e6f7ff"/>
+              <circle cx="210" cy="70" r="40" fill="#cbe7ff"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <h3>Ananya <span class="age">21</span></h3>
+            <div class="meta"><span class="chip">English</span> <span class="chip">Café Hopping</span></div>
+            <p class="muted">Loves local art and hidden cafes.</p>
+          </div>
+          <div class="card-actions">
+            <button class="swipe no">✗</button>
+            <button class="swipe yes">✓</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="explore-tip muted">Tip: Use the filters to narrow results by language or interest.</div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>© <span id="year4"></span> BeMyGuide — Hackathon Demo</div>
+  </footer>
+
+  <script src="index.js"></script>
+  <script>document.getElementById('year4').textContent = new Date().getFullYear();</script>
+</body>
+</html>

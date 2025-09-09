@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sign Up / Login — BeMyGuide</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-left">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+    </div>
+
+    <div class="brand">BeMyGuide</div>
+
+    <div class="nav-right">
+      <a href="home.html" class="nav-link btn-cta">Explore</a>
+      <a href="support.html" class="nav-link">Support</a>
+    </div>
+  </header>
+
+  <main class="page auth-page">
+    <section class="container">
+      <div class="auth-grid">
+        <!-- LEFT: Info / social proof -->
+        <div class="auth-left">
+          <h1>Create your profile</h1>
+          <p class="lead">Sign up as a Local or Traveler. Locals list their specialties and languages — travelers swipe to find a guide.</p>
+          <p class="muted">Fields marked * are required. Passwords are stored locally for this demo — use a proper backend for production.</p>
+        </div>
+
+        <!-- RIGHT: Form -->
+        <div class="auth-right">
+          <form id="signupForm" class="form-card">
+            <label for="name">Full name *</label>
+            <input id="name" name="name" type="text" required placeholder="Aisha Khan" />
+
+            <label for="email">Email *</label>
+            <input id="email" name="email" type="email" required placeholder="you@example.com" />
+
+            <label for="password">Password *</label>
+            <input id="password" name="password" type="password" required placeholder="Create a password" />
+
+            <div class="two-inline">
+              <div>
+                <label for="dob">Date of birth *</label>
+                <input id="dob" name="dob" type="date" required />
+              </div>
+              <div>
+                <label>Gender *</label>
+                <select id="gender" name="gender" required>
+                  <option value="" disabled selected>Select</option>
+                  <option value="female">Female</option>
+                  <option value="male">Male</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+            </div>
+
+            <label for="language">Language *</label>
+            <select id="language" name="language" required>
+              <!-- options populated by index.js for brevity -->
+              <option value="" disabled selected>Select language</option>
+            </select>
+
+            <label for="role">I am a</label>
+            <select id="role" name="role" required>
+              <option value="traveler">Traveler</option>
+              <option value="local">Local (guide)</option>
+            </select>
+
+            <label for="bio">Credentials / Short bio</label>
+            <textarea id="bio" name="bio" placeholder="e.g., I know the best street-food routes in Old Delhi"></textarea>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Create Account</button>
+              <button type="button" id="toggleLogin" class="btn btn-outline">Switch to Login</button>
+            </div>
+
+            <p id="authMsg" class="muted" style="font-size:0.95rem;margin-top:0.5rem"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>© <span id="year3"></span> BeMyGuide — Hackathon Demo</div>
+  </footer>
+
+  <script src="index.js"></script>
+  <script>document.getElementById('year3').textContent = new Date().getFullYear();</script>
+</body>
+</html>
